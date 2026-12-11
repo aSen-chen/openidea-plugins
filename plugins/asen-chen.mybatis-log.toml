@@ -1,0 +1,6 @@
+repository = "https://github.com/aSen-chen/openidea-mybatis-log"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/aSen-chen/openidea-mybatis-log/releases/download/v0.1.0/asen-chen.mybatis-log-0.1.0.oiplugin"
+sha256 = "8e0b0591f886e3cfe9b56afa046fcb700a028ff9bd9135364c9eb948ec8786d2"
