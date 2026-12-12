@@ -14,3 +14,8 @@ sha256 = "746bf0863d0c04fda7d65068533cd69632842b62a4200ddbe619092f10e97fcc"
 version = "0.1.2"
 package = "https://github.com/aSen-chen/openidea-mybatis-log/releases/download/v0.1.2/asen-chen.mybatis-log-0.1.2.oiplugin"
 sha256 = "05ebcf2cade38c6ce63db8d8da4a2d6db955ae8d759d1f136b1c4af8ca3a0177"
+
+[[versions]]
+version = "0.1.3"
+package = "https://github.com/aSen-chen/openidea-mybatis-log/releases/download/v0.1.3/asen-chen.mybatis-log-0.1.3.oiplugin"
+sha256 = "a4beecc874b951b54ef8237878aaba7c563ab862cedae7fb450a0a30cae4c834"
